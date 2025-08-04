@@ -4,6 +4,9 @@
   "javascript.updateImportsOnFileMove.enabled": "always",
   "chat.commandCenter.enabled": false,
   "notebook.formatOnSave.enabled": true,
+  "files.autoSave": "afterDelay",
+  "files.autoSaveDelay": 100,
+  // "files.autoSave": "onWindowChange",
   "eslint.format.enable": true,
   "editor.defaultFormatter": "esbenp.prettier-vscode",
   "editor.formatOnSave": true,
@@ -56,12 +59,64 @@
     "sideBar.background": "#390e44",
     "minimap.background": "#180b1f",
     "tab.activeBackground": "#19043a",
-    "tab.inactiveBackground": "#184644",
-    "terminal.border": "#54462c",
-    "terminal.background": "#54502c",
-    "statusBar.background": "#251c03",
-    "scrollbarSlider.background": "#877b47",
-    "scrollbarSlider.hoverBackground": "#d3b36f"
+    "tab.inactiveBackground": "#3b1846",
+    "terminal.border": "#442c54",
+    "terminal.background": "#3b2c54",
+    // "terminal.background": "#54502c",
+    "statusBar.background": "#170325",
+    "scrollbarSlider.background": "#684787",
+    "scrollbarSlider.hoverBackground": "#a66fd3",
+
+    // more
+    // Tabs & Editor
+    "editor.background": "#14021a",
+    "editor.foreground": "#e0d7f5",
+    // "editorGroupHeader.tabsBackground": "#2a003f",
+    // "tab.activeBackground": "#40025e",
+    "tab.activeForeground": "#ffffff",
+    // "tab.inactiveBackground": "#240033",
+    "tab.inactiveForeground": "#a88cc9",
+
+    // Activity Bar & Side Bar
+    // "activityBar.background": "#1b0026",
+    "activityBar.foreground": "#d9a7ff",
+    "activityBarBadge.background": "#e598ff",
+    // "sideBar.background": "#250034",
+    "sideBar.foreground": "#d5b8ff",
+    "sideBarTitle.foreground": "#ffc0ff",
+
+    // Terminal
+    "terminal.foreground": "#e0e0ff",
+    "terminalCursor.background": "#ffffff",
+    "terminalCursor.foreground": "#ffb3ff",
+    "terminal.ansiBlack": "#000000",
+    "terminal.ansiBlue": "#9370DB",
+    "terminal.ansiCyan": "#7fffd4",
+    "terminal.ansiGreen": "#7fff00",
+    "terminal.ansiMagenta": "#da70d6",
+    "terminal.ansiRed": "#ff4500",
+    "terminal.ansiWhite": "#ffffff",
+    "terminal.ansiYellow": "#ffd700",
+
+    // Status Bar
+    // "statusBar.background": "#2e0050",
+    "statusBar.foreground": "#ffffff",
+    "statusBar.border": "#ff7de9",
+
+    // Minimap
+    // "minimap.background": "#120018",
+    // "minimap.selectionHighlight": "#cba0f5",
+
+    // Scrollbar
+    // "scrollbarSlider.background": "#5b2b7c80",
+    // "scrollbarSlider.hoverBackground": "#c17affb0",
+    "scrollbarSlider.activeBackground": "#e3a9ff",
+
+    // Dropdowns & Panels
+    "dropdown.background": "#2a003f",
+    "dropdown.foreground": "#e5d2ff",
+    "panel.background": "#20002e",
+    "panel.border": "#432b5c"
   },
 
   // closing tag
@@ -91,8 +146,6 @@
   "terminal.integrated.fontSize": 20,
   "diffEditor.wordWrap": "on",
   "security.workspace.trust.untrustedFiles": "open",
-  "files.autoSave": "afterDelay",
-  "files.autoSaveDelay": 1,
 
   // Prettier Config
   "editor.mouseWheelZoom": true,
@@ -209,5 +262,6 @@
         "CHERE_INVOKING": "1"
       }
     }
-  }
+  },
+  "workbench.editor.empty.hint": "hidden"
 }
